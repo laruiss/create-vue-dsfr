@@ -5,7 +5,7 @@
 Avec **NPM** :
 
 ```bash
-npm init vue-dsfr
+npm create vue-dsfr
 ```
 
 Avec **PNPM** :
