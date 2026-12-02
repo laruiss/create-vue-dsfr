@@ -246,3 +246,14 @@ $RECYCLE.BIN/
 
 # End of https://www.toptal.com/developers/gitignore/api/windows,macos,linux,node,vue,vuejs,nuxtjs
 
+
+### Vite / Vitest ###
+__screenshots__/
+*.timestamp-*-*.mjs
+
+### Playwright ###
+test-results/
+playwright-report/
+
+### Editor ###
+!.vscode/settings.json
