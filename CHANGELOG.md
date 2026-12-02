@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.13.0](https://github.com/laruiss/create-vue-dsfr/compare/v1.12.0...v1.13.0) (2026-12-02)
+
+
+### Features
+
+* **templates:** ⬆️ met à jour les templates Nuxt 4 (VueDsfr 9, outillage de test) ([6d64ac3](https://github.com/laruiss/create-vue-dsfr/commit/6d64ac30e624ab980489eb94411372487a3d8fcd))
+* **templates:** ⬆️ met à jour les templates Vue 3 (VueDsfr 9, Vitest 5) ([6187f4d](https://github.com/laruiss/create-vue-dsfr/commit/6187f4d88d8cd1e345ecee4d44718825f4f2bd4e))
+
+
+### Bug Fixes
+
+* **templates:** 🐛 type la prop error de error.vue et complète le libellé Nuxt ([33eef60](https://github.com/laruiss/create-vue-dsfr/commit/33eef60169938742065d0756712014f6027d02b2)), closes [#48](https://github.com/laruiss/create-vue-dsfr/issues/48)
+
 ## [1.12.0](https://github.com/laruiss/create-vue-dsfr/compare/v1.11.0...v1.12.0) (2026-08-12)
 
 
