@@ -52,7 +52,7 @@ const FRAMEWORKS = [
       },
       {
         name: 'nuxt4-ts-complet',
-        display: 'Nuxt4, TS, ESLint, A11y',
+        display: 'Nuxt4, TS, ESLint, A11y, Vitest, Playwright',
         color: blue
       },
     ],
